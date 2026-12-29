@@ -1,7 +1,7 @@
 id = "polytone_plus"
 kind = "native-mod"
 name = "Polytone Plus"
-summary = "Extends Horizon's built-in Polytone support: expression colormaps, force_spawn weather emitters, post_shaders, global_expressions, end_of_frame lens flare, shader compat, and block sound/map-color modifiers."
+summary = "Extends Horizon's built-in Polytone support: expression colormaps, weather emitters, post shaders, global expressions, lens flare, block sounds and map colors."
 description = """
 A clean-room, MIT-licensed native client mod that extends Horizon's built-in `horizon-polytone` resource-pack support so advanced Polytone resource packs (including Visual Effects+) work seamlessly.
 
