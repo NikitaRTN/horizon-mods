@@ -29,6 +29,14 @@ categories = ["decoration", "utility"]
 tags = ["resource-packs", "polytone", "visuals", "shaders", "particles", "client-side"]
 
 [[versions]]
+version = "0.1.1"
+published = "2026-12-29"
+game = "26.4.1"
+file = "polytone_plus-0.1.1.hmod"
+sha256 = "58fb2d7869a33bb0639e032215027b4dbe634eb22417c6908c0e5a63817f1b36"
+changelog = "Critical fix: merge virtual overlay via ResourceRoot::with_runtime_textures so all vanilla/pack textures and fonts stay intact; recursively sanitize #include headers in core shaders (fixes PolyGlobals in sky.fsh includes); fold dead branches and cap unrolled particle expressions under 512 tokens; update pin to Nightly 2026-12-29 (fbf1ec3)."
+
+[[versions]]
 version = "0.1.0"
 published = "2026-12-29"
 game = "26.4.1"
